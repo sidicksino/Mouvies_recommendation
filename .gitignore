@@ -1,0 +1,4 @@
+# Ignorer le fichier similarity volumineux
+similarity.pkl
+movies_list.pkl
+movies.csv
